@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "brand": "Aquafina",
+        "size": "500ml",
+        "color": "blue",
+        "price": 20,
+        "image": "https://example.com/images/aquafina-500ml.jpg"
+    },
+    {
+        "id": 2,
+        "brand": "Mum",
+        "size": "1L",
+        "color": "transparent",
+        "price": 30,
+        "image": "https://example.com/images/mum-1l.jpg"
+    },
+    {
+        "id": 3,
+        "brand": "Fresh",
+        "size": "1.5L",
+        "color": "green",
+        "price": 35,
+        "image": "https://example.com/images/fresh-1-5l.jpg"
+    },
+    {
+        "id": 4,
+        "brand": "Kinley",
+        "size": "2L",
+        "color": "white",
+        "price": 40,
+        "image": "https://example.com/images/kinley-2l.jpg"
+    },
+    {
+        "id": 5,
+        "brand": "Spa",
+        "size": "750ml",
+        "color": "clear",
+        "price": 25,
+        "image": "https://example.com/images/spa-750ml.jpg"
+    }
+]
